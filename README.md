@@ -29,6 +29,8 @@ In Claude Code:
 
 Start a new session for the hooks to take effect. Update later with `/plugin upgrade handoff`; remove with `/plugin uninstall handoff`.
 
+The command is `/handoff` — that's what you type. As a plugin skill it's formally namespaced `/handoff:handoff` (which is what autocomplete shows/expands to), but `/handoff` resolves to it.
+
 ## Usage
 
 ```
