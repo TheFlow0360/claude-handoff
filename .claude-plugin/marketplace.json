@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-handoff",
+  "description": "Per-branch handoff notes for Claude Code.",
+  "owner": { "name": "Florian Koch" },
+  "plugins": [
+    {
+      "name": "handoff",
+      "source": ".",
+      "description": "Per-branch handoff notes — auto-load the non-code knowledge the diff can't show into fresh sessions on the same branch.",
+      "version": "1.0.0",
+      "author": { "name": "Florian Koch" },
+      "homepage": "https://github.com/TheFlow0360/claude-handoff"
+    }
+  ]
+}

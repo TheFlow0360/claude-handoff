@@ -1,0 +1,27 @@
+{
+  "description": "Branch handoff hooks: auto-load the note on session start, nudge to refresh on stop.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/branch-handoff-load.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/branch-handoff-nudge.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

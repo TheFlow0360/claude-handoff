@@ -1,0 +1,7 @@
+{
+  "name": "handoff",
+  "version": "1.0.0",
+  "description": "Per-branch handoff notes for Claude Code — auto-load the non-code knowledge the diff can't show into fresh sessions on the same branch.",
+  "author": { "name": "Florian Koch" },
+  "homepage": "https://github.com/TheFlow0360/claude-handoff"
+}
