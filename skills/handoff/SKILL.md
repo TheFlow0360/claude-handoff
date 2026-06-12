@@ -1,7 +1,7 @@
 ---
 name: handoff
 description: Write or refresh the current git branch's handoff note — the non-code knowledge (goal, decisions and their rationale, gotchas found while implementing, what's done, what's still open, where the key code lives, how to verify) that a fresh agent on this branch should start with. Invoke when finishing a chunk of work on a branch, at the end of implementing a plan, or whenever the user types /handoff. Optionally takes free-text instructions to steer this note (what to focus on, include, or omit), or a subcommand — `workstream …` to set up/manage a multi-repo workstream, or `prune` to clean up orphan notes/workstreams. The note is auto-loaded into future sessions on the same branch by the branch-handoff SessionStart hook.
-argument-hint: [focus instructions… | workstream add [--name "<name>"] <prefix> <repos…> | workstream show | prune]
+argument-hint: '[focus instructions… | workstream add [--name "<name>"] <prefix> <repos…> | workstream show | prune]'
 ---
 
 # /handoff — branch handoff note
